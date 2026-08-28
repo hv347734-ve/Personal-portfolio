@@ -1,0 +1,33 @@
+#project{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap:30px;
+     overflow: hidden;
+}
+.slider{
+    width:90%;
+    height: 300px;
+    
+    display: flex;
+    align-items: center;
+    overflow-y:hidden;
+    overflow-x:scroll ;
+    gap: 30px;
+    scrollbar-width: none;
+    padding: 20px;
+}
+
+#para{
+    font-size: 4vmax;
+    
+    background: linear-gradient(to right, rgb(199, 72, 83), white);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+
+}

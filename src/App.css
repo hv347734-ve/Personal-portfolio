@@ -1,0 +1,16 @@
+#home,
+#about,
+#project,
+#contact {
+    min-height: 100vh;
+}
+
+@media (max-width: 750px) {
+    #home,
+    #about,
+    #project,
+    #contact {
+        min-height: auto;
+        height: auto;
+    }
+}
